@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.PrediksiKecelakaanAplikasi"
+        parent="Theme.Material3.Dark.NoActionBar"/>
+</resources>
